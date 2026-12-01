@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Aliyahijabs Collection</title>
+<title>Aliyahijabs Collection — Promo 12.12</title>
 <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet"/>
 <style>
@@ -17,11 +17,12 @@
 <img alt="Logo Aliyahijab" class="h-16 mx-auto mb-2" src="https://kim-hoa.github.io/aliyahijab/img/logo.png"/>
 <h1 class="text-3xl font-bold">Aliyahijabs Collection</h1>
 <p class="text-sm mt-1">Fashion Hijab Elegan &amp; Terjangkau</p>
+<p class="mt-3 inline-block bg-red-600 text-white text-sm font-bold px-4 py-1 rounded-full">PROMO 12.12</p>
 </header>
 
 <!-- Countdown Flash Sale -->
 <section class="text-center my-8">
-<h2 class="text-xl font-semibold mb-2">Flash Sale Berakhir Dalam:</h2>
+<h2 class="text-xl font-semibold mb-2">Promo 12.12 Berakhir Dalam:</h2>
 <div class="text-2xl text-red-600 space-x-2" id="timer">
 <span id="days">00</span> :
       <span id="hours">00</span> :
@@ -65,11 +66,11 @@
 </section>
 
 <footer class="text-center text-sm py-6 text-gray-500">
-    © 2025 Aliyahijabs. All rights reserved.
+    © 2026 Aliyahijabs. All rights reserved.
   </footer>
 <script>
     // Countdown Flash Sale
-    const countdownDate = new Date("2025-08-05T23:59:59").getTime();
+    const countdownDate = new Date("2026-12-12T23:59:59").getTime();
     const timer = setInterval(() => {
       const now = new Date().getTime();
       const distance = countdownDate - now;
@@ -85,7 +86,8 @@
     }, 1000);
 
     // WhatsApp Order
-    document.getElementById("orderForm").addEventListener("submit", function(e) {
+    const orderForm = document.getElementById("orderForm");
+    if (orderForm) orderForm.addEventListener("submit", function(e) {
       e.preventDefault();
       const name = document.getElementById("name").value;
       const product = document.getElementById("product").value;
